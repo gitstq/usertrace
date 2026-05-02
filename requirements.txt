@@ -1,0 +1,5 @@
+# Optional dependencies for enhanced functionality
+# Core functionality requires NO third-party dependencies
+
+# SOCKS5 proxy support
+PySocks>=1.7.0
